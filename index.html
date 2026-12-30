@@ -222,7 +222,7 @@
 </head>
 <body>
     <div class="container">
-        <h1>On Notice: Zane</h1>
+        <h1>On Notice: Andy</h1>
         
         <img src="90sdancingbaby.gif" alt="baby" width="200px" height="200px">
 
@@ -275,6 +275,7 @@
             },
             "Jon": {
                 incidents: [
+                    new Date(2026, 8, 3), // Sept 3, 2026
                     new Date(2026, 1, 27), // Feb 27, 2026
                     new Date(2025, 9, 19), // Oct 19, 2025
                     new Date(2025, 5, 16), // June 16, 2025
@@ -286,6 +287,7 @@
                     new Date(2024, 10, 19), // Nov 19, 2024
                     new Date(2025, 7, 13), // Aug 13, 2025
                     new Date(2026, 2, 29), // March 29, 2026
+                    new Date(2026, 7, 13), // Aug 13, 2026
                 ]
             },
             "Terry": {
@@ -307,6 +309,7 @@
             "Andy": {
                 incidents: [
                     new Date(2025, 8, 30), // Sept 30, 2025
+                    new Date(2026, 11, 26), // Dec 26, 2026
                 ]
             },
             "Zane": {
@@ -352,9 +355,9 @@
         }
 
         function updateTimer() {
-            const zaneStats = calculateStats('Zane');
-            const dayText = zaneStats.daysSince === 1 ? "day" : "days";
-            document.getElementById('days').textContent = `${zaneStats.daysSince} ${dayText}`;
+            const andyStats = calculateStats('Andy');
+            const dayText = andyStats.daysSince === 1 ? "day" : "days";
+            document.getElementById('days').textContent = `${andyStats.daysSince} ${dayText}`;
         }
 
         function populateLeaderboard() {
